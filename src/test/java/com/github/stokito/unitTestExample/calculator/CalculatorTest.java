@@ -24,6 +24,12 @@ public class CalculatorTest {
 	}
 
 	@Test
+	public void testMinusReturnsDifference() {
+		Calculator calculator = new Calculator();
+		Assert.assertEquals(3, calculator.minus(5, 2));
+	}
+
+	@Test
 	public void testDivide() {
 		Calculator calculator = new Calculator();
 		Assert.assertEquals(2, calculator.divide(6, 3));
