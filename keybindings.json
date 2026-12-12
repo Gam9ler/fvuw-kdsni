@@ -1,0 +1,23 @@
+[
+    {
+        "key": "ctrl+alt+t",
+        "command": "workbench.action.terminal.toggleTerminal"
+    },
+    {
+        "key": "ctrl+alt+s",
+        "command": "workbench.action.files.saveAll"
+    },
+    {
+        "key": "ctrl+alt+f",
+        "command": "editor.action.formatDocument",
+        "when": "editorHasDocumentFormattingProvider && editorTextFocus"
+    },
+    {
+        "key": "ctrl+alt+c",
+        "command": "git.commit"
+    },
+    {
+        "key": "ctrl+alt+e",
+        "command": "workbench.view.extensions"
+    }
+]
