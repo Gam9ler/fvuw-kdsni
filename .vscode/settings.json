@@ -7,7 +7,9 @@
     "editor.rulers": [
         120
     ],
-    "workbench.colorTheme": "Default Dark Modern",
+    "terminal.integrated.fontSize": 14,
+    "terminal.integrated.fontFamily": "Consolas, 'Courier New', monospace",
+    "workbench.colorTheme": "Dark Modern",
     "editor.defaultFormatter": "redhat.java",
     "editor.formatOnSave": true,
     "files.associations": {
