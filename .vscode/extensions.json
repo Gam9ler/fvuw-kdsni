@@ -1,0 +1,11 @@
+{
+    "recommendations": [
+        "vscjava.vscode-java-pack",
+        "redhat.java",
+        "wayou.vscode-todo-highlight",
+        "GitHub.vscode-pull-request-github",
+        "github.vscode-github-actions",
+        "eamodio.gitlens",
+        "MS-CEINTL.vscode-language-pack-ru"
+    ]
+}

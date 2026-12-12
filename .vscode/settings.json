@@ -1,0 +1,27 @@
+{
+    "files.autoSave": "onFocusChange",
+    "editor.fontFamily": "Consolas, 'Courier New', monospace",
+    "editor.fontSize": 16,
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.rulers": [
+        120
+    ],
+    "workbench.colorTheme": "Default Dark Modern",
+    "editor.defaultFormatter": "redhat.java",
+    "editor.formatOnSave": true,
+    "files.associations": {
+        "*.bak": "java"
+    },
+    "java.format.settings.url": ".vscode/java-formatter.xml",
+    "java.format.settings.profile": "LabProfile",
+    "todohighlight.keywords": [
+        "TODO:",
+        "FIXME:",
+        "NOTE:"
+    ],
+    "todohighlight.defaultStyle": {
+        "backgroundColor": "#ffcc00",
+        "color": "#000000"
+    }
+}

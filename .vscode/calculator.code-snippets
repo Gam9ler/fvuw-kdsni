@@ -1,0 +1,35 @@
+{
+    "JUnit 4 test for Calculator": {
+        "prefix": "junit-calc",
+        "body": [
+            "@Test",
+            "public void ${1:should}${2:CalculateSum}() {",
+            "    // given",
+            "    Calculator calculator = new Calculator();",
+            "",
+            "    // when",
+            "    int actual = calculator.${3:sum}(${4:2}, ${5:3});",
+            "",
+            "    // then",
+            "    assertEquals(${6:5}, actual);",
+            "}"
+        ],
+        "description": "Шаблон JUnit 4 теста для проекта calculator-unit-test-example-java"
+    },
+    "Calculator method with Javadoc": {
+        "prefix": "calc-method",
+        "body": [
+            "/**",
+            " * ${1:Описание метода}.",
+            " *",
+            " * @param ${2:a} ${3:первое слагаемое}",
+            " * @param ${4:b} ${5:второе слагаемое}",
+            " * @return ${6:результат}",
+            " */",
+            "public int ${7:sum}(int ${2:a}, int ${4:b}) {",
+            "    return ${2:a} + ${4:b};",
+            "}"
+        ],
+        "description": "Метод калькулятора с Javadoc-комментарием"
+    }
+}
