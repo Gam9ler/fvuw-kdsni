@@ -1,0 +1,23 @@
+package student;
+
+import com.github.stokito.unitTestExample.calculator.Calculator;
+
+/**
+ * Демонстрационный класс для проверки подсветки синтаксиса Java
+ * в файле с нестандартным расширением .bak.
+ */
+public class StudentDemo {
+
+    public static void main(String[] args) {
+        Calculator calculator = new Calculator();
+
+        // TODO: добавить проверку деления на ноль
+        System.out.println("2 + 3 = " + calculator.sum(2, 3));
+
+        // FIXME: метод minus() возвращает сумму вместо разности
+        System.out.println("5 - 2 = " + calculator.minus(5, 2));
+
+        // NOTE: после исправления ошибки тест должен проходить
+        System.out.println("6 * 7 = " + calculator.multiply(6, 7));
+    }
+}
