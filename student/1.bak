@@ -14,7 +14,7 @@ public class StudentDemo {
         // TODO: добавить проверку деления на ноль
         System.out.println("2 + 3 = " + calculator.sum(2, 3));
 
-        // FIXME: метод minus() возвращает сумму вместо разности
+        // NOTE: ошибка исправлена в ветке colleague/minus-fix
         System.out.println("5 - 2 = " + calculator.minus(5, 2));
 
         // NOTE: после исправления ошибки тест должен проходить
